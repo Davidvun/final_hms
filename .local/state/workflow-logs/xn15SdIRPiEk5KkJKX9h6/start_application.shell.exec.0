@@ -1,0 +1,89 @@
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 06, 2026 - 09:53:45
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[06/Jul/2026 09:53:46] [m"GET / HTTP/1.1" 200 22759[0m
+[06/Jul/2026 09:53:47] [32m"GET / HTTP/1.1" 302 0[0m
+[06/Jul/2026 09:53:47] [m"GET /login/ HTTP/1.1" 200 3288[0m
+[06/Jul/2026 09:53:47] [m"GET /media/hospital_logo/ChatGPT_Image_Jun_19_2026_12_42_29_PM.png HTTP/1.1" 200 2139517[0m
+[06/Jul/2026 09:55:38] [m"GET /insurance/ HTTP/1.1" 200 24256[0m
+[06/Jul/2026 09:56:28] [m"GET /insurance/5/delete/ HTTP/1.1" 200 18374[0m
+[06/Jul/2026 09:56:32] [32m"POST /insurance/5/delete/ HTTP/1.1" 302 0[0m
+[06/Jul/2026 09:56:33] [m"GET /insurance/ HTTP/1.1" 200 23611[0m
+[06/Jul/2026 09:56:39] [m"GET /laboratory/catalog/ HTTP/1.1" 200 402788[0m
+[06/Jul/2026 09:57:12] [m"GET /patients/ HTTP/1.1" 200 21240[0m
+[06/Jul/2026 09:57:18] [m"GET /patients/32/visit/create/ HTTP/1.1" 200 18093[0m
+[06/Jul/2026 09:57:25] [32m"POST /patients/32/visit/create/ HTTP/1.1" 302 0[0m
+[06/Jul/2026 09:57:25] [m"GET /patients/32/ HTTP/1.1" 200 21285[0m
+[06/Jul/2026 09:57:41] [m"GET /billing/admin/revoked-payments/ HTTP/1.1" 200 21157[0m
+[06/Jul/2026 09:58:04] [m"GET /users/ HTTP/1.1" 200 24522[0m
+[06/Jul/2026 09:58:15] [m"GET /users/32/edit/ HTTP/1.1" 200 21076[0m
+[06/Jul/2026 09:58:23] [m"GET /users/32/reset-password/ HTTP/1.1" 200 17832[0m
+[06/Jul/2026 09:58:33] [32m"POST /users/32/reset-password/ HTTP/1.1" 302 0[0m
+[06/Jul/2026 09:58:35] [m"GET /users/ HTTP/1.1" 200 24838[0m
+[06/Jul/2026 09:58:40] [32m"GET /logout/ HTTP/1.1" 302 0[0m
+[06/Jul/2026 09:58:40] [m"GET /login/ HTTP/1.1" 200 3288[0m
+[06/Jul/2026 10:07:13] [32m"POST /login/ HTTP/1.1" 302 0[0m
+[06/Jul/2026 10:07:14] [32m"GET /dashboard/ HTTP/1.1" 302 0[0m
+[06/Jul/2026 10:07:14] [m"GET /change-password/ HTTP/1.1" 200 13092[0m
+[06/Jul/2026 10:07:14] [32m"GET /media/hospital_logo/ChatGPT_Image_Jun_19_2026_12_42_29_PM.png HTTP/1.1" 302 0[0m
+[06/Jul/2026 10:07:15] [m"GET /change-password/ HTTP/1.1" 200 13092[0m
+[06/Jul/2026 10:07:33] [32m"POST /change-password/ HTTP/1.1" 302 0[0m
+[06/Jul/2026 10:07:33] [m"GET /dashboard/ HTTP/1.1" 200 15459[0m
+[06/Jul/2026 10:07:35] [m"GET /media/hospital_logo/ChatGPT_Image_Jun_19_2026_12_42_29_PM.png HTTP/1.1" 200 2139517[0m
+[06/Jul/2026 10:07:40] [m"GET /patients/visit/32/ HTTP/1.1" 200 22473[0m
+[06/Jul/2026 10:07:49] [m"GET /laboratory/request/32/ HTTP/1.1" 200 27824[0m
+[06/Jul/2026 10:11:10] [32m"GET /logout/ HTTP/1.1" 302 0[0m
+[06/Jul/2026 10:11:10] [m"GET /login/ HTTP/1.1" 200 3290[0m
+[06/Jul/2026 10:11:11] [m"GET /media/hospital_logo/ChatGPT_Image_Jun_19_2026_12_42_29_PM.png HTTP/1.1" 200 2139517[0m
+[06/Jul/2026 10:11:20] [32m"POST /login/ HTTP/1.1" 302 0[0m
+[06/Jul/2026 10:11:21] [m"GET /dashboard/ HTTP/1.1" 200 22769[0m
+[06/Jul/2026 10:11:21] [m"GET /media/hospital_logo/ChatGPT_Image_Jun_19_2026_12_42_29_PM.png HTTP/1.1" 200 2139517[0m
+[06/Jul/2026 10:11:30] [m"GET /laboratory/catalog/ HTTP/1.1" 200 402788[0m
+/home/runner/workspace/laboratory/models.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 06, 2026 - 10:14:03
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[06/Jul/2026 10:14:05] [m"GET / HTTP/1.1" 200 22759[0m
+[06/Jul/2026 10:14:06] [m"GET /media/hospital_logo/ChatGPT_Image_Jun_19_2026_12_42_29_PM.png HTTP/1.1" 200 2139517[0m
+/home/runner/workspace/laboratory/views.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 06, 2026 - 10:14:18
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[06/Jul/2026 10:14:19] [m"GET / HTTP/1.1" 200 22759[0m
+/home/runner/workspace/laboratory/views.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 06, 2026 - 10:14:22
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[06/Jul/2026 10:14:23] [m"GET / HTTP/1.1" 200 22759[0m

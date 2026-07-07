@@ -1,0 +1,18 @@
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 14:25:01
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[04/Jul/2026 14:25:02] [m"GET / HTTP/1.1" 200 22759[0m
+[04/Jul/2026 14:25:10] [32m"GET /laboratory/catalog/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 14:25:10] [m"GET /login/ HTTP/1.1" 200 3288[0m
+[04/Jul/2026 14:25:10] [m"GET /media/hospital_logo/ChatGPT_Image_Jun_19_2026_12_42_29_PM.png HTTP/1.1" 200 2139517[0m
+[04/Jul/2026 14:27:01] [m"GET /laboratory/catalog/ HTTP/1.1" 200 333944[0m
+[04/Jul/2026 14:39:35] [m"GET /consumables/ HTTP/1.1" 200 36612[0m
+[04/Jul/2026 14:47:40] [m"GET /consumables/ HTTP/1.1" 200 36612[0m

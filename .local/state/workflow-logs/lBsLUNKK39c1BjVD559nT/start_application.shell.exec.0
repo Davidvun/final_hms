@@ -1,0 +1,94 @@
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 06, 2026 - 09:47:40
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[06/Jul/2026 09:47:43] [m"GET / HTTP/1.1" 200 22759[0m
+[06/Jul/2026 09:47:43] [36m"GET /media/hospital_logo/ChatGPT_Image_Jun_19_2026_12_42_29_PM.png HTTP/1.1" 304 0[0m
+[06/Jul/2026 09:47:51] [m"GET / HTTP/1.1" 200 22759[0m
+[06/Jul/2026 09:47:51] [36m"GET /media/hospital_logo/ChatGPT_Image_Jun_19_2026_12_42_29_PM.png HTTP/1.1" 304 0[0m
+[06/Jul/2026 09:47:57] [m"GET /laboratory/catalog/ HTTP/1.1" 200 333944[0m
+[06/Jul/2026 09:48:13] [32m"POST /laboratory/catalog/category/create/ HTTP/1.1" 302 0[0m
+[06/Jul/2026 09:48:14] [m"GET /laboratory/catalog/ HTTP/1.1" 200 335291[0m
+[06/Jul/2026 09:48:48] [32m"POST /laboratory/catalog/test/create/ HTTP/1.1" 302 0[0m
+[06/Jul/2026 09:48:48] [m"GET /laboratory/catalog/ HTTP/1.1" 200 338033[0m
+[06/Jul/2026 09:49:15] [32m"POST /laboratory/catalog/test/264/component/create/ HTTP/1.1" 302 0[0m
+[06/Jul/2026 09:49:15] [m"GET /laboratory/catalog/ HTTP/1.1" 200 338841[0m
+[06/Jul/2026 09:49:42] [32m"POST /laboratory/catalog/test/264/component/create/ HTTP/1.1" 302 0[0m
+[06/Jul/2026 09:49:43] [m"GET /laboratory/catalog/ HTTP/1.1" 200 339392[0m
+[06/Jul/2026 09:50:01] [m"GET /billing/supplies/ HTTP/1.1" 200 17813[0m
+[06/Jul/2026 09:50:07] [m"GET /consumables/ HTTP/1.1" 200 36612[0m
+[06/Jul/2026 09:50:22] [m"GET /laboratory/catalog/ HTTP/1.1" 200 339109[0m
+[06/Jul/2026 09:50:27] [m"GET /insurance/ HTTP/1.1" 200 23331[0m
+[06/Jul/2026 09:51:53] [m"GET /insurance/ HTTP/1.1" 200 23331[0m
+/home/runner/workspace/laboratory/views.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 06, 2026 - 09:52:58
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[06/Jul/2026 09:52:59] [m"GET / HTTP/1.1" 200 22759[0m
+/home/runner/workspace/laboratory/views.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 06, 2026 - 09:53:02
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[06/Jul/2026 09:53:03] [m"GET / HTTP/1.1" 200 22759[0m
+/home/runner/workspace/laboratory/urls.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 06, 2026 - 09:53:05
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[06/Jul/2026 09:53:06] [m"GET / HTTP/1.1" 200 22759[0m
+/home/runner/workspace/core/views.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 06, 2026 - 09:53:30
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[06/Jul/2026 09:53:31] [m"GET / HTTP/1.1" 200 22759[0m
+/home/runner/workspace/core/urls.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 06, 2026 - 09:53:32
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[06/Jul/2026 09:53:32] [m"GET / HTTP/1.1" 200 22759[0m

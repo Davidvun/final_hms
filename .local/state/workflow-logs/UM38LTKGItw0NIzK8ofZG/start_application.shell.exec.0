@@ -1,0 +1,46 @@
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 12:02:08
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[04/Jul/2026 12:02:08] [m"GET / HTTP/1.1" 200 22905[0m
+[04/Jul/2026 12:02:45] [m"GET /insurance/ HTTP/1.1" 200 23439[0m
+[04/Jul/2026 12:02:54] [32m"POST /set-my-language/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 12:02:54] [m"GET /insurance/ HTTP/1.1" 200 23439[0m
+[04/Jul/2026 12:03:01] [32m"POST /set-my-language/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 12:03:02] [m"GET /insurance/ HTTP/1.1" 200 23331[0m
+[04/Jul/2026 12:03:15] [m"GET /dashboard/ HTTP/1.1" 200 22769[0m
+[04/Jul/2026 12:03:21] [32m"POST /set-my-language/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 12:03:22] [m"GET /dashboard/ HTTP/1.1" 200 22915[0m
+[04/Jul/2026 12:03:26] [32m"POST /set-my-language/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 12:03:27] [m"GET /dashboard/ HTTP/1.1" 200 22915[0m
+[04/Jul/2026 12:03:30] [32m"POST /set-my-language/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 12:03:31] [m"GET /dashboard/ HTTP/1.1" 200 22915[0m
+[04/Jul/2026 12:03:34] [32m"POST /set-my-language/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 12:03:34] [m"GET /dashboard/ HTTP/1.1" 200 22769[0m
+[04/Jul/2026 12:03:38] [32m"POST /set-my-language/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 12:03:38] [m"GET /dashboard/ HTTP/1.1" 200 22915[0m
+[04/Jul/2026 12:03:47] [32m"POST /set-my-language/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 12:03:47] [m"GET /dashboard/ HTTP/1.1" 200 22769[0m
+[04/Jul/2026 12:03:51] [32m"POST /set-my-language/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 12:03:51] [m"GET /dashboard/ HTTP/1.1" 200 22915[0m
+[04/Jul/2026 12:04:07] [m"GET /settings/ HTTP/1.1" 200 34008[0m
+/home/runner/workspace/core/views.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 12:05:00
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[04/Jul/2026 12:05:01] [m"GET / HTTP/1.1" 200 22905[0m

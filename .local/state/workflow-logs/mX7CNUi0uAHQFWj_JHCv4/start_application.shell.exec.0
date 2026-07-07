@@ -1,0 +1,312 @@
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 11:50:50
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[04/Jul/2026 11:50:53] [32m"GET / HTTP/1.1" 302 0[0m
+[04/Jul/2026 11:50:53] [m"GET /login/ HTTP/1.1" 200 3217[0m
+[04/Jul/2026 11:50:53] [m"GET /media/hospital_logo/ChatGPT_Image_Jun_19_2026_12_42_29_PM.png HTTP/1.1" 200 2139517[0m
+[04/Jul/2026 11:51:18] [m"GET /login/ HTTP/1.1" 200 3216[0m
+[04/Jul/2026 11:51:18] [m"GET /media/hospital_logo/ChatGPT_Image_Jun_19_2026_12_42_29_PM.png HTTP/1.1" 200 2139517[0m
+[04/Jul/2026 11:52:23] [m"POST /login/ HTTP/1.1" 200 3337[0m
+[04/Jul/2026 11:53:42] [32m"POST /login/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 11:53:42] [m"GET /dashboard/ HTTP/1.1" 200 21982[0m
+[04/Jul/2026 11:53:47] [m"GET /login/ HTTP/1.1" 200 3216[0m
+[04/Jul/2026 11:53:47] [m"GET /media/hospital_logo/ChatGPT_Image_Jun_19_2026_12_42_29_PM.png HTTP/1.1" 200 2139517[0m
+[04/Jul/2026 11:54:03] [m"GET /users/ HTTP/1.1" 200 23739[0m
+[04/Jul/2026 11:55:31] [m"GET /insurance/ HTTP/1.1" 200 22544[0m
+[04/Jul/2026 11:55:31] [m"GET /media/hospital_logo/ChatGPT_Image_Jun_19_2026_12_42_29_PM.png HTTP/1.1" 200 2139517[0m
+[04/Jul/2026 11:55:36] [m"GET /settings/ HTTP/1.1" 200 33076[0m
+[04/Jul/2026 11:55:44] [32m"POST /settings/ HTTP/1.1" 302 0[0m
+Internal Server Error: /settings/
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/core/middleware.py", line 23, in __call__
+    translation.activate(lang)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/__init__.py", line 182, in activate
+    return _trans.activate(language)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 302, in activate
+    _active.value = translation(language)
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 291, in translation
+    _translations[language] = DjangoTranslation(language)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 171, in __init__
+    self._add_local_translations()
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 231, in _add_local_translations
+    translation = self._new_gnu_trans(localedir)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 198, in _new_gnu_trans
+    return gettext_module.translation(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/gettext.py", line 538, in translation
+    t = _translations.setdefault(key, class_(fp))
+                                      ^^^^^^^^^^
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/gettext.py", line 272, in __init__
+    self._parse(fp)
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/gettext.py", line 424, in _parse
+    catalog[str(msg, charset)] = str(tmsg, charset)
+                                 ^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'ascii' codec can't decode byte 0xc3 in position 15: ordinal not in range(128)
+[04/Jul/2026 11:55:45] [35;1m"GET /settings/ HTTP/1.1" 500 118268[0m
+Internal Server Error: /favicon.ico
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/core/middleware.py", line 23, in __call__
+    translation.activate(lang)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/__init__.py", line 182, in activate
+    return _trans.activate(language)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 302, in activate
+    _active.value = translation(language)
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 291, in translation
+    _translations[language] = DjangoTranslation(language)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 171, in __init__
+    self._add_local_translations()
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 231, in _add_local_translations
+    translation = self._new_gnu_trans(localedir)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 198, in _new_gnu_trans
+    return gettext_module.translation(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/gettext.py", line 538, in translation
+    t = _translations.setdefault(key, class_(fp))
+                                      ^^^^^^^^^^
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/gettext.py", line 272, in __init__
+    self._parse(fp)
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/gettext.py", line 424, in _parse
+    catalog[str(msg, charset)] = str(tmsg, charset)
+                                 ^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'ascii' codec can't decode byte 0xc3 in position 15: ordinal not in range(128)
+[04/Jul/2026 11:55:46] [35;1m"GET /favicon.ico HTTP/1.1" 500 117794[0m
+Internal Server Error: /favicon.ico
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/core/middleware.py", line 23, in __call__
+    translation.activate(lang)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/__init__.py", line 182, in activate
+    return _trans.activate(language)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 302, in activate
+    _active.value = translation(language)
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 291, in translation
+    _translations[language] = DjangoTranslation(language)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 171, in __init__
+    self._add_local_translations()
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 231, in _add_local_translations
+    translation = self._new_gnu_trans(localedir)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 198, in _new_gnu_trans
+    return gettext_module.translation(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/gettext.py", line 538, in translation
+    t = _translations.setdefault(key, class_(fp))
+                                      ^^^^^^^^^^
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/gettext.py", line 272, in __init__
+    self._parse(fp)
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/gettext.py", line 424, in _parse
+    catalog[str(msg, charset)] = str(tmsg, charset)
+                                 ^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'ascii' codec can't decode byte 0xc3 in position 15: ordinal not in range(128)
+[04/Jul/2026 11:57:16] [35;1m"GET /favicon.ico HTTP/1.1" 500 117794[0m
+/home/runner/workspace/core/models.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 11:59:44
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/core/middleware.py", line 23, in __call__
+    translation.activate(lang)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/__init__.py", line 182, in activate
+    return _trans.activate(language)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 302, in activate
+    _active.value = translation(language)
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 291, in translation
+    _translations[language] = DjangoTranslation(language)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 171, in __init__
+    self._add_local_translations()
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 231, in _add_local_translations
+    translation = self._new_gnu_trans(localedir)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 198, in _new_gnu_trans
+    return gettext_module.translation(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/gettext.py", line 538, in translation
+    t = _translations.setdefault(key, class_(fp))
+                                      ^^^^^^^^^^
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/gettext.py", line 272, in __init__
+    self._parse(fp)
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/gettext.py", line 424, in _parse
+    catalog[str(msg, charset)] = str(tmsg, charset)
+                                 ^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'ascii' codec can't decode byte 0xc3 in position 15: ordinal not in range(128)
+[04/Jul/2026 11:59:46] [35;1m"GET / HTTP/1.1" 500 118133[0m
+/home/runner/workspace/core/views.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 12:00:24
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/core/middleware.py", line 23, in __call__
+    translation.activate(lang)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/__init__.py", line 182, in activate
+    return _trans.activate(language)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 302, in activate
+    _active.value = translation(language)
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 291, in translation
+    _translations[language] = DjangoTranslation(language)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 171, in __init__
+    self._add_local_translations()
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 231, in _add_local_translations
+    translation = self._new_gnu_trans(localedir)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 198, in _new_gnu_trans
+    return gettext_module.translation(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/gettext.py", line 538, in translation
+    t = _translations.setdefault(key, class_(fp))
+                                      ^^^^^^^^^^
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/gettext.py", line 272, in __init__
+    self._parse(fp)
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/gettext.py", line 424, in _parse
+    catalog[str(msg, charset)] = str(tmsg, charset)
+                                 ^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'ascii' codec can't decode byte 0xc3 in position 15: ordinal not in range(128)
+[04/Jul/2026 12:00:24] [35;1m"GET / HTTP/1.1" 500 118133[0m
+/home/runner/workspace/core/urls.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 12:00:27
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/core/middleware.py", line 23, in __call__
+    translation.activate(lang)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/__init__.py", line 182, in activate
+    return _trans.activate(language)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 302, in activate
+    _active.value = translation(language)
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 291, in translation
+    _translations[language] = DjangoTranslation(language)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 171, in __init__
+    self._add_local_translations()
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 231, in _add_local_translations
+    translation = self._new_gnu_trans(localedir)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 198, in _new_gnu_trans
+    return gettext_module.translation(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/gettext.py", line 538, in translation
+    t = _translations.setdefault(key, class_(fp))
+                                      ^^^^^^^^^^
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/gettext.py", line 272, in __init__
+    self._parse(fp)
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/gettext.py", line 424, in _parse
+    catalog[str(msg, charset)] = str(tmsg, charset)
+                                 ^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'ascii' codec can't decode byte 0xc3 in position 15: ordinal not in range(128)
+[04/Jul/2026 12:00:28] [35;1m"GET / HTTP/1.1" 500 118133[0m
+/home/runner/workspace/core/middleware.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 12:00:32
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/core/middleware.py", line 28, in __call__
+    translation.activate(lang)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/__init__.py", line 182, in activate
+    return _trans.activate(language)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 302, in activate
+    _active.value = translation(language)
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 291, in translation
+    _translations[language] = DjangoTranslation(language)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 171, in __init__
+    self._add_local_translations()
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 231, in _add_local_translations
+    translation = self._new_gnu_trans(localedir)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/utils/translation/trans_real.py", line 198, in _new_gnu_trans
+    return gettext_module.translation(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/gettext.py", line 538, in translation
+    t = _translations.setdefault(key, class_(fp))
+                                      ^^^^^^^^^^
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/gettext.py", line 272, in __init__
+    self._parse(fp)
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/gettext.py", line 424, in _parse
+    catalog[str(msg, charset)] = str(tmsg, charset)
+                                 ^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'ascii' codec can't decode byte 0xc3 in position 15: ordinal not in range(128)
+[04/Jul/2026 12:00:33] [35;1m"GET / HTTP/1.1" 500 118403[0m

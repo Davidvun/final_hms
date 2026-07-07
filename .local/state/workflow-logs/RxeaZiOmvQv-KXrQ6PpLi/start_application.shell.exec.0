@@ -1,0 +1,316 @@
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 12:05:03
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[04/Jul/2026 12:05:04] [m"GET / HTTP/1.1" 200 22905[0m
+[04/Jul/2026 12:21:07] [m"GET /settings/ HTTP/1.1" 200 32317[0m
+[04/Jul/2026 12:21:16] [32m"POST /set-my-language/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 12:21:16] [m"GET /settings/ HTTP/1.1" 200 32182[0m
+[04/Jul/2026 12:21:19] [32m"GET /logout/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 12:21:19] [m"GET /login/ HTTP/1.1" 200 3288[0m
+[04/Jul/2026 12:21:31] [m"POST /login/ HTTP/1.1" 200 3409[0m
+[04/Jul/2026 12:21:44] [m"POST /login/ HTTP/1.1" 200 3410[0m
+[04/Jul/2026 12:21:45] [m"GET /media/hospital_logo/ChatGPT_Image_Jun_19_2026_12_42_29_PM.png HTTP/1.1" 200 2139517[0m
+[04/Jul/2026 12:21:51] [32m"POST /login/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 12:21:51] [m"GET /dashboard/ HTTP/1.1" 200 22769[0m
+[04/Jul/2026 12:21:51] [m"GET /media/hospital_logo/ChatGPT_Image_Jun_19_2026_12_42_29_PM.png HTTP/1.1" 200 2139517[0m
+[04/Jul/2026 12:21:56] [m"GET /users/ HTTP/1.1" 200 24522[0m
+[04/Jul/2026 12:22:00] [m"GET /users/35/reset-password/ HTTP/1.1" 200 17836[0m
+[04/Jul/2026 12:22:07] [32m"POST /users/35/reset-password/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 12:22:07] [m"GET /users/ HTTP/1.1" 200 24842[0m
+[04/Jul/2026 12:22:13] [32m"GET /logout/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 12:22:14] [m"GET /login/ HTTP/1.1" 200 3289[0m
+[04/Jul/2026 12:22:34] [32m"POST /login/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 12:22:34] [32m"GET /dashboard/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 12:22:34] [m"GET /change-password/ HTTP/1.1" 200 13966[0m
+[04/Jul/2026 12:22:35] [32m"GET /media/hospital_logo/ChatGPT_Image_Jun_19_2026_12_42_29_PM.png HTTP/1.1" 302 0[0m
+[04/Jul/2026 12:22:35] [m"GET /change-password/ HTTP/1.1" 200 13966[0m
+[04/Jul/2026 12:22:57] [32m"POST /change-password/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 12:22:58] [m"GET /dashboard/ HTTP/1.1" 200 15339[0m
+[04/Jul/2026 12:22:58] [m"GET /media/hospital_logo/ChatGPT_Image_Jun_19_2026_12_42_29_PM.png HTTP/1.1" 200 2139517[0m
+[04/Jul/2026 12:23:06] [32m"POST /set-my-language/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 12:23:07] [m"GET /dashboard/ HTTP/1.1" 200 15085[0m
+[04/Jul/2026 14:04:17] [32m"GET /settings/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 14:04:17] [m"GET /dashboard/ HTTP/1.1" 200 15319[0m
+[04/Jul/2026 14:04:18] [m"GET /media/hospital_logo/ChatGPT_Image_Jun_19_2026_12_42_29_PM.png HTTP/1.1" 200 2139517[0m
+[04/Jul/2026 14:04:26] [32m"GET /logout/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 14:04:26] [m"GET /login/ HTTP/1.1" 200 3289[0m
+[04/Jul/2026 14:04:26] [m"GET /media/hospital_logo/ChatGPT_Image_Jun_19_2026_12_42_29_PM.png HTTP/1.1" 200 2139517[0m
+[04/Jul/2026 14:04:39] [32m"POST /login/ HTTP/1.1" 302 0[0m
+[04/Jul/2026 14:04:39] [m"GET /dashboard/ HTTP/1.1" 200 22769[0m
+[04/Jul/2026 14:04:43] [m"GET /settings/ HTTP/1.1" 200 32182[0m
+/home/runner/workspace/core/models.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 14:07:04
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[04/Jul/2026 14:07:04] [m"GET / HTTP/1.1" 200 23135[0m
+/home/runner/workspace/core/models.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 14:07:08
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[04/Jul/2026 14:07:09] [m"GET / HTTP/1.1" 200 23135[0m
+/home/runner/workspace/core/models.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 14:07:14
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[04/Jul/2026 14:07:15] [m"GET / HTTP/1.1" 200 23135[0m
+/home/runner/workspace/laboratory/models.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 14:07:21
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[04/Jul/2026 14:07:22] [m"GET / HTTP/1.1" 200 23135[0m
+/home/runner/workspace/core/context_processors.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 14:07:31
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/core/decorators.py", line 37, in wrapped
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/core/views.py", line 178, in dashboard
+    return render(request, 'core/dashboard.html', ctx)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/template/base.py", line 170, in render
+    with context.bind_template(self):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/template/context.py", line 259, in bind_template
+    context = processor(self.request)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/core/context_processors.py", line 28, in pending_changes
+    'currency2': currency2,
+                 ^^^^^^^^^
+UnboundLocalError: cannot access local variable 'currency2' where it is not associated with a value
+[04/Jul/2026 14:07:32] [35;1m"GET / HTTP/1.1" 500 114306[0m
+/home/runner/workspace/core/context_processors.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 14:07:35
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/core/decorators.py", line 37, in wrapped
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/core/views.py", line 178, in dashboard
+    return render(request, 'core/dashboard.html', ctx)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/template/base.py", line 170, in render
+    with context.bind_template(self):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nix/store/iizfzmqjdfvbyx82gqw92glb5zl6m4my-python3-3.12.12/lib/python3.12/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.12/site-packages/django/template/context.py", line 259, in bind_template
+    context = processor(self.request)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/core/context_processors.py", line 27, in pending_changes
+    'currency2': currency2,
+                 ^^^^^^^^^
+NameError: name 'currency2' is not defined. Did you mean: 'currency'?
+[04/Jul/2026 14:07:36] [35;1m"GET / HTTP/1.1" 500 114161[0m
+/home/runner/workspace/core/context_processors.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 14:07:39
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[04/Jul/2026 14:07:39] [m"GET / HTTP/1.1" 200 22759[0m
+[04/Jul/2026 14:07:40] [m"GET /media/hospital_logo/ChatGPT_Image_Jun_19_2026_12_42_29_PM.png HTTP/1.1" 200 2139517[0m
+/home/runner/workspace/core/views.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 14:07:45
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[04/Jul/2026 14:07:46] [m"GET / HTTP/1.1" 200 22759[0m
+/home/runner/workspace/core/views.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 14:07:52
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[04/Jul/2026 14:07:53] [m"GET / HTTP/1.1" 200 22759[0m
+/home/runner/workspace/core/views.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 14:07:59
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[04/Jul/2026 14:08:00] [m"GET / HTTP/1.1" 200 22759[0m
+/home/runner/workspace/laboratory/views.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 14:08:06
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[04/Jul/2026 14:08:07] [m"GET / HTTP/1.1" 200 22759[0m
+/home/runner/workspace/laboratory/views.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 14:08:11
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[04/Jul/2026 14:08:12] [m"GET / HTTP/1.1" 200 22759[0m
+/home/runner/workspace/billing/views.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 14:08:16
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[04/Jul/2026 14:08:17] [m"GET / HTTP/1.1" 200 22759[0m
+/home/runner/workspace/billing/views.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 14:08:50
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[04/Jul/2026 14:08:50] [m"GET / HTTP/1.1" 200 22759[0m
+/home/runner/workspace/core/views.py changed, reloading.
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+July 04, 2026 - 14:08:51
+Django version 5.2.15, using settings 'hms.settings'
+Starting development server at http://0.0.0.0:5000/
+Quit the server with CONTROL-C.
+
+[33;1mWARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/[0m
+[04/Jul/2026 14:08:52] [m"GET / HTTP/1.1" 200 22759[0m
